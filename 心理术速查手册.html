@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心理术速查手册 - 附录</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --border-color: #e9ecef;
+            --quote-bg: #f1f7fd;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: var(--accent-color);
+            margin-top: 30px;
+        }
+
+        /* 表格样式 */
+        .table-container {
+            overflow-x: auto;
+            background: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 500px;
+        }
+
+        th {
+            background-color: #fcfcfc;
+            color: var(--text-muted);
+            font-weight: 600;
+            text-align: left;
+            padding: 15px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.95rem;
+        }
+
+        tr:hover {
+            background-color: #fafafa;
+        }
+
+        /* 话术模板样式 */
+        .template-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .template-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .template-card strong {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        blockquote {
+            margin: 0;
+            padding: 10px 15px;
+            background: var(--quote-bg);
+            border-radius: 4px;
+            font-style: italic;
+            color: #444;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        /* 打卡表样式 */
+        .check-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .check-item {
+            background: var(--card-bg);
+            margin-bottom: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+        }
+
+        .check-box {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--accent-color);
+            border-radius: 4px;
+            margin-right: 15px;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .day-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        /* 底部提醒 */
+        .footer-note {
+            text-align: center;
+            margin-top: 80px;
+            padding: 40px;
+            background: #2c3e50;
+            color: #fff;
+            border-radius: 8px;
+        }
+
+        .footer-note p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .template-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>心理术速查手册</h1>
+        <p style="color: var(--text-muted); margin-top: 10px;">掌握沟通主动权，建立认知防御墙</p>
+    </header>
+
+    <section>
+        <h2>附录一：36个心理术速查索引</h2>
+
+        <h3>💼 职场/谈判场景</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>场景</th><th>推荐技巧</th><th>所在章节</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>想让领导同意你的方案</td><td>01 潜意识引导术</td><td>第一篇</td></tr>
+                    <tr><td>想让同事帮忙</td><td>02 Yes Set / 13 登门槛</td><td>第一、三篇</td></tr>
+                    <tr><td>谈判时不想先亮底牌</td><td>08 沉默施压术</td><td>第二篇</td></tr>
+                    <tr><td>推动客户做决定</td><td>15 稀缺性制造</td><td>第三篇</td></tr>
+                    <tr><td>不想被客户压价</td><td>19 点单式提问</td><td>第四篇</td></tr>
+                    <tr><td>在会议上掌握话语权</td><td>22 座位权力学</td><td>第四篇</td></tr>
+                    <tr><td>被同事当众否定</td><td>24 冷处理反击</td><td>第四篇</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>🤝 社交/破冰场景</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>场景</th><th>推荐技巧</th><th>所在章节</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>第一次见面快速建立信任</td><td>05 巴纳姆效应</td><td>第一篇</td></tr>
+                    <tr><td>让对方觉得“你很懂我”</td><td>09 冷读实战</td><td>第二篇</td></tr>
+                    <tr><td>让对话更顺畅</td><td>10 镜像同步</td><td>第二篇</td></tr>
+                    <tr><td>想让对方答应邀约</td><td>03 二选一陷阱</td><td>第一篇</td></tr>
+                    <tr><td>想让对方多说话</td><td>08 沉默施压术</td><td>第二篇</td></tr>
+                    <tr><td>夸人显得更真诚</td><td>23 反差赞美法</td><td>第四篇</td></tr>
+                    <tr><td>对付傲慢的人</td><td>24 冷处理反击</td><td>第四篇</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>❤️ 亲密关系/约会场景</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>场景</th><th>推荐技巧</th><th>所在章节</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>保持吸引力</td><td>25 神秘感管理</td><td>第五篇</td></tr>
+                    <tr><td>让对方想你</td><td>26 间歇性强化</td><td>第五篇</td></tr>
+                    <tr><td>制造期待感</td><td>27 未完成诱惑</td><td>第五篇</td></tr>
+                    <tr><td>打破“好人卡”困境</td><td>28 黑暗引力</td><td>第五篇</td></tr>
+                    <tr><td>打破暧昧僵局</td><td>29 嫉妒诱发术</td><td>第五篇</td></tr>
+                    <tr><td>制造心动感</td><td>12 吊桥效应</td><td>第二篇</td></tr>
+                    <tr><td>整体节奏控制</td><td>30 推拉艺术</td><td>第五篇</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>🛡️ 防御/反套路场景</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>场景</th><th>推荐技巧</th><th>所在章节</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>怀疑被精神操控</td><td>31 煤气灯预警</td><td>第六篇</td></tr>
+                    <tr><td>对方总让你帮忙</td><td>32 心理边界</td><td>第六篇</td></tr>
+                    <tr><td>被人孤立</td><td>33 孤立反制</td><td>第六篇</td></tr>
+                    <tr><td>被“捧杀”</td><td>34 恶意赞美识别</td><td>第六篇</td></tr>
+                    <tr><td>临场冷静应对</td><td>35 观察者心态</td><td>第六篇</td></tr>
+                    <tr><td>对方先给好处再提要求</td><td>06 互惠原理反制</td><td>第一篇</td></tr>
+                    <tr><td>对方用稀缺性逼你</td><td>15 稀缺性反制</td><td>第三篇</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>附录二：10个万能话术模板</h2>
+        <div class="template-grid">
+            <div class="template-card">
+                <strong>模板1：引导倾听</strong>
+                <blockquote>“你有没有注意到……？你觉得呢？”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板2：Yes Set 诱导</strong>
+                <blockquote>“你今天下午有空吗？... 你手头的事情是不是快弄完了？... 你觉得顺手帮个小忙应该没问题吧？”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板3：二选一（去负向化）</strong>
+                <blockquote>“你是想A，还是想B？”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板4：极致简单拒绝</strong>
+                <blockquote>“这个我帮不了。” / “我不方便。”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板5：防纠缠拒绝</strong>
+                <blockquote>“我说过了，不行。”（不解释、不重复）</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板6：反煤气灯回应</strong>
+                <blockquote>“我的感受是真实的，不需要你同意。”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板7：防捧杀预警</strong>
+                <blockquote>“谢谢。你先说什么事，我看看能不能帮。”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板8：瓦解群体压力</strong>
+                <blockquote>“谁说的？我去问问他。”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板9：争取决策缓冲</strong>
+                <blockquote>“我需要想一想，晚点回复你。”</blockquote>
+            </div>
+            <div class="template-card">
+                <strong>模板10：初见万能冷读</strong>
+                <blockquote>“你给人的感觉是______，但我猜你内心其实______。”</blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>附录三：7天社交博弈训练打卡表</h2>
+        <div class="check-list">
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第1天：观察日</span>
+                    观察主导权归属；记录一次让你“不舒服”的对话及对方措辞。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第2天：拒绝日</span>
+                    对至少一个人说“不”；练习使用“不解释”拒绝模板。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第3天：提问日</span>
+                    使用一次“二选一”提问；练习一次沉默施压。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第4天：冷读日</span>
+                    对不熟的人使用万能冷读模板；观察对方微表情与反应。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第5天：边界日</span>
+                    识别“煤气灯”信号；使用防御回应保护心理边界。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第6天：控场日</span>
+                    有意识地选择座位；练习“开口前默数2秒”的节奏控制。
+                </div>
+            </div>
+            <div class="check-item">
+                <div class="check-box"></div>
+                <div>
+                    <span class="day-title">第7天：复盘日</span>
+                    总结成败案例；明确下周重点练习的单一技巧。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>附录四：推荐书单与延伸资源</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>书名</th><th>作者</th><th>核心价值</th></tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f1f7fd;"><td colspan="3"><strong>🌟 入门级（轻松好读）</strong></td></tr>
+                    <tr><td>《影响力》</td><td>罗伯特·西奥迪尼</td><td>心理触发机制的源头</td></tr>
+                    <tr><td>《掌控谈话》</td><td>克里斯·沃斯</td><td>FBI实战级谈判话术</td></tr>
+                    <tr><td>《人性的弱点》</td><td>戴尔·卡耐基</td><td>底层社交逻辑经典</td></tr>
+                    <tr style="background-color: #f1f7fd;"><td colspan="3"><strong>🚀 进阶级（系统硬核）</strong></td></tr>
+                    <tr><td>《思考，快与慢》</td><td>丹尼尔·卡尼曼</td><td>大脑双系统决策模型</td></tr>
+                    <tr><td>《煤气灯效应》</td><td>罗宾·斯特恩</td><td>精神操控深度识别</td></tr>
+                    <tr style="background-color: #f1f7fd;"><td colspan="3"><strong>📚 心理学经典</strong></td></tr>
+                    <tr><td>《社会性动物》</td><td>埃利奥特·阿伦森</td><td>社会心理学最佳入门</td></tr>
+                    <tr><td>《非暴力沟通》</td><td>马歇尔·卢森堡</td><td>实现真诚沟通的终极指南</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer class="footer-note">
+        <p><strong>💡 提示</strong>：书单里的书，买一本读一本。不要同时买三本，读完再买下一本。</p>
+        <div style="margin-top: 20px; font-size: 1.5rem; letter-spacing: 5px;">全书完</div>
+    </footer>
+</div>
+
+</body>
+</html>
